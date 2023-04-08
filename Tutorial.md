@@ -1,4 +1,5 @@
 # Cache tutorial
+Throughout the tutorial, in the examples we will be assuming that "myData" is your Caché instance, to avoid confusion I do this
 
 ## Why is it a good idea to create several cache instances?
 
@@ -32,3 +33,23 @@ print(data) -- "data"
 
 - **key: any**: the identifier with which the stored data can be accessed in the future
 - **data: any**: information to cache (it is important that in case you want to add information to the table with the same key, it will not be possible, so in case you want to cache the same information, do it with another key)
+
+<br><br><br>
+
+# Obtaining data in cache
+
+Obviously, if you insert data, there must be some way to get it, so this method helps you with that!
+
+```lua
+local data = myCache:Collect("key")
+print(data) --> "data"
+```
+
+> This method receives 1 parameter: `key: string`
+
+- **key: string | nil**: the identifier with which you stored the data you want to access (you can put nil, or leave it empty to get all the information inside your cache instance) 
+
+<br><br><br>
+
+# Accessing other cache instances
+TODO
