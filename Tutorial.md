@@ -16,3 +16,19 @@ local myCache = Cache.new(true, "someIdentifier")
 
 - **public: boolean (false | true)**: Indicates if your cache instance can be accessed from another script (I do not recommend using it if you are not going to access the data from other scripts, this is for security)
 - **identifier: any**: The identifier with which the instance will be named in order to be accessible to other scripts (in case you do not give any identifier, a GUID will be assigned as identifier, later we will see how to access another instance without identifier).
+
+<br><br><br>
+
+# Caching data
+
+when inserting cached data, it will return what you have inserted, so you can save it in a variable to know if it was inserted correctly!
+
+```lua
+local data = myCache:Insert("key", "data")
+print(data) -- "data"
+```
+
+> This method receives 2 parameters: `key: string`, `data: any`
+
+- **key: any**: the identifier with which the stored data can be accessed in the future
+- **data: any**: information to cache (it is important that in case you want to add information to the table with the same key, it will not be possible, so in case you want to cache the same information, do it with another key)
