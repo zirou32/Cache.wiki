@@ -1,1 +1,1 @@
-Welcome to the Cache wiki!
+In this section you can learn how to use ModuleScript easily!
