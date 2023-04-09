@@ -1,5 +1,5 @@
 # Cache tutorial
-Throughout the tutorial, in the examples we will be assuming that "myData" is your Caché instance, to avoid confusion I do this
+Throughout the tutorial, in the examples we will be assuming that "myData" is your Cache instance, to avoid confusion I do this
 
 ## Why is it a good idea to create several cache instances?
 
